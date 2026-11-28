@@ -2,6 +2,17 @@
   "organisation": "Arike Care",
   "issues": [
     {
+      "id": "2026-11",
+      "date": "2026-11-01",
+      "format": "html",
+      "file": "2026/11/2026-11-arikecare-newsletter.html",
+      "title": "A new home for Arike",
+      "pdf": "exports/2026-11.pdf?v=4bbd2c3c",
+      "issue": 41,
+      "version": "386246d5",
+      "thumbnail": "thumbnails/2026-11.jpg?v=db07ee19"
+    },
+    {
       "id": "2026-10",
       "date": "2026-10-01",
       "format": "html",
