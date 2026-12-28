@@ -2,6 +2,17 @@
   "organisation": "Arike Care",
   "issues": [
     {
+      "id": "2026-12",
+      "date": "2026-12-01",
+      "format": "html",
+      "file": "2026/12/2026-12-arikecare-newsletter.html",
+      "title": "A Star That Lit Up a Life",
+      "issue": 42,
+      "version": "9d93c6f1",
+      "thumbnail": "thumbnails/2026-12.jpg?v=6ad8e588",
+      "pdf": "2026/12/2026-12-arikecare-newsletter.pdf?v=6c698582"
+    },
+    {
       "id": "2026-11",
       "date": "2026-11-01",
       "format": "html",
